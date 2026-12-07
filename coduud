@@ -1,0 +1,114 @@
+# def info(nas,ner,dugaar,huis,sonirhol):
+#     return nas,ner,dugaar,huis,sonirhol
+# value2=info("ganaa",16,89647277,"eregtei","shatar")
+# print(value2)
+# def too(a,b,c):
+#     if a<=b and a<=c:
+#         return "a n hamgin baga"
+#     elif b<=a and b<=c:
+#         return "b n hamgin baga"
+#     elif c<=a and c<=b:
+#         return "c n hamgin baga"
+# value=too(5248555453958305332748909583040,5873248926846289462386426489202,573264726472648723647826487236423687)
+# print(value)
+# def shalgah(a):
+#     if a%2==0:
+#         return "tegsh"
+#     else:
+#         return "sondgoi"
+# value3=shalgah(10)
+# print(value3)
+# def dugaar(a):
+#     if a>=0:
+#         return "eyreg"
+#     else:
+#         return "sorog"
+# value4=dugaar(-3)
+# print(value4)
+# def dun(score):
+#     if score<=100 and score>=90:
+#         return "A"
+#     elif score<=90 and score>=80:
+#         return "B"
+#     elif score<=80 and score>=70:
+#         return "C"
+#     elif score<=70 and score>=60:
+#         return "C"
+#     elif score<60:
+#         return "UNASAN"
+# value5=dun(70)
+# print(value5)
+# def dundaj(a1,a2,a3):
+#     D=(a1+a2+a3)/3
+#     return D
+# value6=dundaj(13,26,67)
+# print(value6)
+# def entry(password, user):
+#     if password=="nfiangi1234" and user=="admin":
+#         return "nevterlee"
+#     else:
+#         return "BURUU BAINA"
+# value7=entry("nfiangi1234", "admin")
+# print(value7)
+# def utas(price, sale):
+#     if price>500000:
+#         discount=price*sale/100
+#         total=price-discount
+#         return total, discount
+#     else:
+#         return "no discount"
+# value8=utas(400000, 30)
+# print(value8)
+# def loan_check(salary, age,debt):
+#     if salary>=2000000 and age>=21 and debt>=700:
+#         return "zeel ologno"
+#     else:
+#         return "zeel olgohgui"
+# value9=loan_check(3000000, 22, 900)
+# print(value9)
+# def loan_check2(salary2,age2,debt2):
+#     if salary2<2000000:
+#         return "tsalin 2 sayas deesh baih ystoi"
+#     elif age2<21:
+#         return "nas 21-ees deesh baih ystoi"
+#     elif debt2<700:
+#         return "zeeliin onoo 700 gaas ih baih ystoi"
+#     else:
+#         return "zeel olgonoo"
+# value10=loan_check2(4000000,28,600)
+# print(value10)
+# def avrg(math, eng, proggram):
+#     sum=(math+eng+proggram)/3
+#     return sum
+# shalgalt=avrg(80, 95, 90)
+# print(shalgalt)
+# def scholarship(math_score, eng_score,programming_score,attendence):
+#     average=(math_score+eng_score+programming_score)/3
+#     if math_score>=80 and eng_score>=80 and programming_score>=80 and attendence>=90 and average>90:
+#         return "100 huvi tetgeleg"
+#     elif math_score>=80 and eng_score>=80 and programming_score>=80 and attendence>90 and average>85 and average<89:
+#         return "50 huviin tetgeleg"
+#     elif math_score>=80 and eng_score>=80 and programming_score>=80 and attendence>=90 and average>80 and average<84:
+#         return "25 huviin tetgeleg"
+#     else:
+#         "tetgeleg olgohgui"
+# value11=scholarship(98,89,88,95)
+# print(value11)
+# def find_min(a3, b3, c3):
+#     if a3<=b3 and a3<=c3:
+#         return a3
+#     elif b3<=a3 and b3<=c3:
+#         return b3
+#     elif c3<=a3 and c3<=b3:
+#         return c3
+# value12=find_min(4,9,2)
+# print(value12)
+def honglolt(tolbor):
+    if tolbor>100000:
+        discount2=tolbor/100*10
+        total2=tolbor-discount2
+        return total2
+    else:
+        return "nemelt mongoo ur"
+value13=honglolt(150000)
+print(value13)
